@@ -1,7 +1,7 @@
 
 # 40c3PCBLEDC100R
 
-![]("https://github.com/user-attachments/assets/d692fa62-913b-4617-aa82-82b4f41fff8f")
+![image](https://github.com/user-attachments/assets/d692fa62-913b-4617-aa82-82b4f41fff8f)
 
 The 40c3PCBLEDC100 is a Coaster for your drinks with option for LED and microcontroller upgrade. By stacking the coasters, you can also build nice blinky towers.
 
