@@ -1,0 +1,11 @@
+﻿Designator,Footprint,Quantity,Value,LCSC Part #
+A1,Protoarea_round,1,~,
+"D1, D2, D3, D4, D5, D6, D7, D8",WS2812_THT,8,WS2812D-F5,C190565
+"H1, H6",MountingHole_3.2mm_M3_DIN965_Pad,2,+5V,
+"H4, H5",MountingHole_3.2mm_M3_DIN965_Pad,2,GND,
+Q1,TO-92_Inline_Wide,1,ZVNL110A,
+R1,1206_combi_handsolder,1,100,
+"R2, R3",1206_combi_handsolder,2,10k,
+TP1,TestPoint_THTPad_D2.5mm_Drill1.2mm,1,Din,
+TP2,TestPoint_THTPad_D2.5mm_Drill1.2mm,1,Dout,
+U1,WEMOS_D1_mini_light,1,WEMOS_D1_mini,
