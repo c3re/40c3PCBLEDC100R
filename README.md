@@ -1,4 +1,7 @@
+
 # 40c3PCBLEDC100R
+
+![image](https://github.com/user-attachments/assets/d692fa62-913b-4617-aa82-82b4f41fff8f)
 
 The 40c3PCBLEDC100 is a Coaster for your drinks with option for LED and microcontroller upgrade. By stacking the coasters, you can also build nice blinky towers.
 
@@ -12,7 +15,6 @@ Important: Do not power the board by USB and an external power supply at the sam
 The Din pin of the first LED is connected to pin D4 (GPIO2) of the Wemos D1 mini. ...well, not directly: there is a MOS-FET Transistor in between to shift the signal level from 3.3V to 5V. 
 Two of the mounting holes are connected to GND, two of the holes are connected to 5V. You can use this feature to stack multiple 40c3PCBLEDc100R Boards with brass spacers.
 
-The button is connected to D3 (GPIO0) and GND. In WLED (Time & Macros -> Button actions) you can configure actions for short, long and double click.
 
 ## License
     
