@@ -9,6 +9,9 @@ The 40c3PCBLEDC100 is a Coaster for your drinks with option for LED and microcon
 
 ## Rev.0
 
+### Beginner-friendly Instructions with pictures
+[click here](https://github.com/c3re/40c3PCBLEDC100R/blob/main/Rev.0/40c3pcb_anleitung_instruction.pdf)
+
 ### Electrical connections
 
 Important: Do not power the board by USB and an external power supply at the same time!
@@ -16,7 +19,7 @@ The Din pin of the first LED is connected to pin D4 (GPIO2) of the Wemos D1 mini
 Two of the mounting holes are connected to GND, two of the holes are connected to 5V. You can use this feature to stack multiple 40c3PCBLEDc100R Boards with brass spacers.
 
 
-## License
+### License
     
 40c3PCBLEDC100R © 2026 by c3RE is licensed under CC BY 4.0. To view a copy of this license,   
 visit http://creativecommons.org/licenses/by/4.0/
