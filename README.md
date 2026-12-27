@@ -20,11 +20,12 @@ Two of the mounting holes are connected to GND, two of the holes are connected t
 
 Beware!
 New LED have different Pinout:
-pin
-1    data in
-2    data out
-3    +5V
-4    GND
+|pin|  |
+|---|---|
+|1  |  data in|
+|2  |  data out|
+|3  |  +5V|
+|4 |   GND|
 
 
 
