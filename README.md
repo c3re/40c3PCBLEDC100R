@@ -10,8 +10,10 @@ The 40c3PCBLEDC100 is a Coaster for your drinks with option for LED and microcon
 ## Rev.0
 
 ### Beginner-friendly Instructions with pictures
+Try with LED1 first. If ok, then solder LED 2-8
 [new LED Pinout!](https://github.com/c3re/40c3PCBLEDC100R/blob/main/Rev.0/ws2812-pinout2026.jpg)
-[click here](https://github.com/c3re/40c3PCBLEDC100R/blob/main/Rev.0/40c3pcb_anleitung_instruction.pdf)
+
+[pdf](https://github.com/c3re/40c3PCBLEDC100R/blob/main/Rev.0/40c3pcb_anleitung_instruction.pdf)
 
 ### Electrical connections
 
