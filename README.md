@@ -19,13 +19,7 @@ The Din pin of the first LED is connected to pin D4 (GPIO2) of the Wemos D1 mini
 Two of the mounting holes are connected to GND, two of the holes are connected to 5V. You can use this feature to stack multiple 40c3PCBLEDc100R Boards with brass spacers.
 
 Beware!
-New LED have different Pinout:
-|pin|  |
-|---|---|
-|1  |  data in|
-|2  |  data out|
-|3  |  +5V|
-|4 |   GND|
+New LED have different Pinout.
 
 
 
