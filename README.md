@@ -23,6 +23,21 @@ Two of the mounting holes are connected to GND, two of the holes are connected t
 Beware!
 New LED have different Pinout.
 
+### Microcontroller
+Type: "Wemos" D1 mini, ESP8266
+#### Firmware
+some Controllers are pre-flashed with WLED, some not.
+
+we suggest WLED: 
+* https://install.wled.me/
+* https://kno.wled.ge/
+
+you can also create your own firmware using Arduino or other platforms. Check out https://github.com/adafruit/Adafruit_NeoPixel
+
+### proto-area
+some ideas: microphone, buttons, potentiometer, LDR, DMX512, ...
+
+
 
 
 ### License
